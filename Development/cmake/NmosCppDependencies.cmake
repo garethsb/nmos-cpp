@@ -87,6 +87,7 @@ if(${CMAKE_SYSTEM_NAME} STREQUAL "Windows")
     target_compile_definitions(
         Boost INTERFACE
         _WIN32_WINNT=${WIN32_WINNT}
+        BOOST_ASIO_DISABLE_WINDOWS_SRWLOCK
         )
 endif()
 if(CMAKE_CXX_COMPILER_ID MATCHES GNU)
